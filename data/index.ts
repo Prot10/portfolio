@@ -1,8 +1,8 @@
 export const site = {
   url: "https://andreaprotani.com",
-  title: "Andrea Protani | PhD Researcher & Kosmico Co-founder",
+  title: "Andrea Protani | Kosmico Co-founder & PhD Researcher",
   description:
-    "Andrea Protani researches multimodal generative models and agentic AI for neuroscience at CERN and UPF. Co-founder of Kosmico, the AI workspace for collaborative research. Builder of open-source tools.",
+    "Andrea Protani is co-founder of Kosmico, the native AI workspace for multiplayer and traceable research. PhD researcher on multimodal generative models and agentic AI for neuroscience at CERN and UPF. Builder of open-source tools.",
   keywords: [
     "Andrea Protani",
     "Kosmico",
@@ -25,11 +25,12 @@ export const site = {
 
 export const profile = {
   name: "Andrea Protani",
-  roles: ["Research Scientist", "PhD Student", "Co-founder"],
+  roles: ["Co-founder", "Research Scientist", "PhD Student"],
   location: "Geneva, Switzerland",
   email: "info@andreaprotani.com",
-  tagline: "Full-time PhD student and founder. Open source projects on the side.",
-  bio: "Research scientist and PhD student at UPF, based at CERN in Geneva. I work on multimodal generative models and agentic systems for neurological diagnostics: federated learning, brain signals, and privacy-preserving medical AI. Co-founder of Kosmico, an AI workspace for collaborative research. MSc in Data Science and BSc in Statistics from Sapienza University of Rome.",
+  tagline:
+    "Co-founder of Kosmico. PhD student by day. Open source on the side.",
+  bio: "Co-founder of Kosmico, the native AI workspace for multiplayer and traceable research. Research scientist and PhD student at UPF, based at CERN in Geneva. I work on multimodal generative models and agentic systems for neurological diagnostics: federated learning, brain signals, and privacy-preserving medical AI. MSc in Data Science and BSc in Statistics from Sapienza University of Rome.",
 };
 
 export const navItems = [
@@ -45,7 +46,7 @@ export const stats = [
   { value: "8", label: "Publications" },
   { value: "25", label: "Citations" },
   { value: "3", label: "Institutions" },
-  { value: "2", label: "Open-source projects" },
+  { value: "3", label: "Open-source projects" },
 ];
 
 export const researchFocus = [
@@ -69,24 +70,24 @@ export const researchFocus = [
 export const kosmico = {
   name: "Kosmico",
   url: "https://kosmico.ai/en",
-  tagline: "The all-in-one AI workspace for collaborative research",
+  tagline: "Multiplayer and traceable research",
   description:
-    "Everything in one place, built for collaboration with agents and teammates. Write, cite, plan, and run projects with Kosmo, an agent that lives inside your workspace and actually does the work.",
+    "We are building Kosmico around a simple idea: the project, not the paper, should be the shared object of research. One native AI workspace where labs write, cite, experiment, and plan together, with Kosmo, an agent that lives inside your project and actually does the work.",
   features: [
     {
-      title: "Native AI workspace",
+      title: "Keep the work together",
       description:
-        "LaTeX, notebooks, PDFs, and code in one environment, with @kosmo always one message away.",
+        "LaTeX, notebooks, PDFs, and code in one workspace with visible, scoped access. No more re-explaining context across scattered tools.",
     },
     {
-      title: "Built for labs",
+      title: "Make research multiplayer",
       description:
-        "Shared projects, role-based access, channels, and calendars. Already powering researchers at CERN and universities.",
+        "Share the chain behind the paper, not just the PDF. Coauthors and their agents see hypotheses, experiments, and decisions as they develop.",
     },
     {
-      title: "Research loop, closed",
+      title: "Make progress legible",
       description:
-        "Literature review, bibliography management, deep research across academic databases, and knowledge graphs, all connected.",
+        "Failed attempts, direction changes, and evidence stay connected. Everyone can pick up where the project left off.",
     },
   ],
 };
@@ -233,7 +234,7 @@ export const workExperience: TimelineItem[] = [
     title: "Co-founder",
     subtitle: "Kosmico",
     period: "Present",
-    desc: "Building the AI workspace for collaborative research: writing, citing, planning, and agent-assisted workflows in one place.",
+    desc: "Building the native AI workspace for multiplayer and traceable research: one place where labs keep the work together, collaborate in context, and preserve the trajectory behind every result.",
     link: "https://kosmico.ai/en",
   },
   {
@@ -326,6 +327,16 @@ export interface OpenSourceProject {
 export const openSourceProjects: OpenSourceProject[] = [
   {
     id: 1,
+    title: "MyDemoStudio",
+    description: "Native macOS screen recorder for polished product demos",
+    longDescription:
+      "Press record, get the polished cut. Re-renders your capture with auto-zoom, gradient backdrop, and a smooth cursor, with no subscription. Drivable by an AI agent over MCP with 24 tools.",
+    tags: ["Swift", "SwiftUI", "Metal", "MCP", "AGPL-3.0"],
+    demoUrl: "https://prot10.github.io/MyDemoStudio/",
+    githubUrl: "https://github.com/Prot10/MyDemoStudio",
+  },
+  {
+    id: 2,
     title: "MyTripPlanner",
     description: "AI road trip planner with the Ulisse agent",
     longDescription:
@@ -335,7 +346,7 @@ export const openSourceProjects: OpenSourceProject[] = [
     githubUrl: "https://github.com/Prot10/MyTripPlanner",
   },
   {
-    id: 2,
+    id: 3,
     title: "MyMacCleaner",
     description: "macOS system utility with Liquid Glass UI",
     longDescription:
