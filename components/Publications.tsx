@@ -90,8 +90,10 @@ const PublicationItem = ({
 const Publications = () => {
   const [openAbstract, setOpenAbstract] = useState<number | null>(null);
   const { expanded, toggle } = useExpandable();
-  const preview = publications.slice(0, INITIAL_VISIBLE);
-  const extra = publications.slice(INITIAL_VISIBLE);
+  const spotlight = publications.find((pub) => pub.spotlight);
+  const listed = publications.filter((pub) => !pub.spotlight);
+  const preview = listed.slice(0, INITIAL_VISIBLE);
+  const extra = listed.slice(INITIAL_VISIBLE);
 
   const renderItem = (pub: Publication) => (
     <PublicationItem
@@ -110,8 +112,7 @@ const Publications = () => {
         <div className="min-w-0">
           <p className="section-label mb-3">Publications</p>
           <h2 className="section-title">
-            Peer-reviewed work in federated learning, medical AI, and agentic
-            systems
+            Peer-reviewed work in medical AI and agentic systems
           </h2>
         </div>
         {scholarUrl && (
@@ -125,6 +126,31 @@ const Publications = () => {
           </a>
         )}
       </div>
+
+      {spotlight && (
+        <article className="mb-10 sm:mb-12 border border-signal/25 bg-gradient-to-br from-signal/8 via-ink to-ink p-6 sm:p-8">
+          <h3 className="font-display text-xl sm:text-2xl text-paper leading-snug">
+            {spotlight.title}
+          </h3>
+          <p className="mt-3 text-xs sm:text-sm text-paper-faint break-words">
+            {spotlight.authors}
+          </p>
+          <p className="mt-1 text-xs text-paper-faint/70 italic break-words">
+            {spotlight.venue}
+          </p>
+          <p className="mt-4 text-sm text-paper-muted leading-relaxed max-w-prose">
+            {spotlight.abstract}
+          </p>
+          <a
+            href={spotlight.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-5 font-mono text-xs link-signal"
+          >
+            Read paper →
+          </a>
+        </article>
+      )}
 
       <div>
         {preview.map(renderItem)}
