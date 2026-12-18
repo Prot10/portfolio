@@ -1,5 +1,5 @@
 import GenerativeFlowViz from "@/components/GenerativeFlowViz";
-import { researchFocus, stats } from "@/data";
+import { researchFocus } from "@/data";
 
 const About = () => {
   return (
@@ -21,20 +21,7 @@ const About = () => {
         <GenerativeFlowViz />
       </div>
 
-      <div className="mt-12 sm:mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8">
-        {stats.map((stat) => (
-          <div key={stat.label}>
-            <p className="font-display text-3xl sm:text-4xl text-signal">
-              {stat.value}
-            </p>
-            <p className="mt-1 font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-paper-faint">
-              {stat.label}
-            </p>
-          </div>
-        ))}
-      </div>
-
-      <div className="mt-16 sm:mt-20 grid grid-cols-1 lg:grid-cols-3 gap-px bg-[rgba(255,255,255,0.08)]">
+      <div className="mt-12 sm:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-px bg-[rgba(255,255,255,0.08)]">
         {researchFocus.map((area) => (
           <div
             key={area.title}

@@ -42,13 +42,6 @@ export const navItems = [
   { name: "Contact", link: "#contact" },
 ];
 
-export const stats = [
-  { value: "8", label: "Publications" },
-  { value: "25", label: "Citations" },
-  { value: "3", label: "Institutions" },
-  { value: "3", label: "Open-source projects" },
-];
-
 export const researchFocus = [
   {
     title: "Multimodal Generative Models",
@@ -113,9 +106,39 @@ export interface Publication {
   type: PublicationType;
   abstract: string;
   link: string;
+  spotlight?: boolean;
 }
 
 export const publications: Publication[] = [
+  {
+    id: 9,
+    title:
+      "BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching",
+    authors:
+      "A. Protani, R. Taiello, P. Cacace, M. Molina Van Den Bosch, M.A. Gonzalez Ballester, L. Serio",
+    venue: "ICLR 2027",
+    year: 2027,
+    citations: 0,
+    type: "conference",
+    spotlight: true,
+    abstract:
+      "Recovers fMRI functional connectivity from scalp EEG with conditional flow matching. Sampled trajectories keep the cross-region covariance that mean-squared-error decoders discard, and the same draws give a calibrated ensemble spread.",
+    link: "https://openreview.net/forum?id=JdSRS0BDoS",
+  },
+  {
+    id: 10,
+    title:
+      "FedSwitch: From Standard to Balanced Aggregation via Private Histogram Estimation in Federated Medical Image Classification",
+    authors:
+      "P. Cacace, R. Taiello, A. Protani, M. Molina Van den Bosch, D. Reis Santos, P. Brutti, L. Serio",
+    venue: "MICCAI 2026",
+    year: 2026,
+    citations: 0,
+    type: "conference",
+    abstract:
+      "Estimates the global label histogram under client-level differential privacy, then switches from standard averaging to distribution-aware aggregation when labels are imbalanced across hospitals.",
+    link: "https://doi.org/10.1007/978-3-032-38091-3_28",
+  },
   {
     id: 1,
     title:
